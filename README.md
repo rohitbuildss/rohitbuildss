@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Rohit Khamkar 👋
 
-<!--
-**rohitbuildss/rohitbuildss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Software Developer focused on building efficient and scalable applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Currently learning Java and strengthening core programming concepts
+- Building frontend projects using modern web technologies
+- Improving Data Structures & Algorithms skills
+- Passionate about writing clean and maintainable code
+
+---
+
+## 🛠 Tech Stack
+
+### 💻 Programming
+- Java
+- JavaScript
+
+### 🌐 Frontend
+- HTML
+- CSS
+- React
+
+### 🗄️ Backend & Database
+- Node.js
+- MongoDB
+
+---
+
+## 📈 Currently Working On
+- Mastering Java fundamentals
+- Practicing DSA in Java
+- Building full-stack projects
+
+---
+
+## 📫 Connect With Me
+
+- Email: khamkarrohit374@gmail.com
+
+---
+
+⭐ Always learning. Always building. Always improving.
